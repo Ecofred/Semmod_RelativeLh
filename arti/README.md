@@ -1,3 +1,3 @@
 # Purpose
 
-a folder ready to contain artifacts
+A folder for artifacts.
