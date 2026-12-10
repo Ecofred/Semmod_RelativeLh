@@ -17,7 +17,7 @@ Resources that helped me explore relative references in Semmod:
 
 az, dotnet, sqlcmd, python, fab cli, pwsh
 
-## Todo
+## Instruction
 - Create your target workspace.
 - Create a cloud connection of type "Lakehouse."
 - Adapt the Fabric CI/CD `.*-ws-config.yml` and `.*-ws-parameter.yml` files to your setup.
