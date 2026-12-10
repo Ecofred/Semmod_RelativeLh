@@ -5,14 +5,14 @@
     # activate the virtual environment
     .\env\Scripts\Activate.ps1
     # install the required packages
-    pip install --upgrade pip
+    python.exe -m pip install --upgrade pip    
     pip install -r requirements.txt
     Install-Module powershell-yaml -Force -Scope CurrentUser
     dotnet tool restore
 
 
 <## authenticate with Azure CLI and tools #>
-    az login --output none # already done with ADO Service Connection
+    az login --output none # Adapt to the way you login
     fab auth login --azure-cli
 
 <## Setup variables #>

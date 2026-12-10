@@ -1,0 +1,5 @@
+# every files but the README.md
+# only for temporary files
+*
+!README.md
+!.gitignore

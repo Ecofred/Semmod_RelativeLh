@@ -1,3 +1,1 @@
-fabric-cicd==1.5.0
 ms-fabric-cli
-pyyaml
