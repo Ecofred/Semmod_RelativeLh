@@ -1,0 +1,5 @@
+semantic_model_binding:
+  # Global lakehouse connection concept
+    default:
+        connection_id:
+            _ALL_: ["64a780d1-97ad-4df6-babe-6323469afcc2"] # Lakehouse Tenant Connection GUID

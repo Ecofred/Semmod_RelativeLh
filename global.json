@@ -1,0 +1,10 @@
+{
+  "sdk": {
+    "version": "9.0.321",
+    "rollForward": "latestMajor",
+    "allowPrerelease": false
+  },
+  "msbuild-sdks": {
+    "Microsoft.Build.Sql": "2.4.0"
+  }
+}

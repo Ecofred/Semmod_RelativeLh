@@ -1,0 +1,1 @@
+expression LakehouseName = "lh" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]

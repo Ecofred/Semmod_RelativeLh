@@ -1,0 +1,7 @@
+core:
+    workspace:
+      DEV: "Semmod_RelativeLh"
+
+    repository_directory: "."
+
+    parameter: "Semmod_RelativeLh-ws-parameter.yml"

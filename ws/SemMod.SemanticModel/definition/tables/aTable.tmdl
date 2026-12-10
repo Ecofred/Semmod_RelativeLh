@@ -1,0 +1,27 @@
+table aTable
+	lineageTag: 5817fac5-22e2-4336-8c3e-f8f88a63cf4c
+
+	column col
+		dataType: int64
+		formatString: 0
+		isAvailableInMdx: false
+		sourceProviderType: int
+		lineageTag: b87edc95-b15f-46c6-809d-4bfd75354d6e
+		sourceLineageTag: col
+		summarizeBy: none
+		sourceColumn: col
+
+		annotation SummarizationSetBy = Automatic
+	partition aTable = m
+		source =
+			let
+				Source = Lakehouse.Contents([HierarchicalNavigation = true, EnableVorder = true, OutputMetadataRefresh = true]),
+				#"Navigation 1" = Source{[workspaceId = "."]}[Data],
+				#"Navigation 2" = #"Navigation 1"{[lakehouseName = LakehouseName]}[Data],
+				#"Navigation 3" = #"Navigation 2"{[Id = "dbo", ItemKind = "Schema"]}[Data],
+				aTable = #"Navigation 3"{[Id = "aTable", ItemKind = "View"]}[Data]
+			in
+				aTable
+
+	annotation PBI_ResultType = Table
+
